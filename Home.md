@@ -5,7 +5,7 @@
 ## Features
 
 * [Create / Open / Save](https://github.com/pixel-corp/tedit-support/wiki/Create---Open---Save)
-* Editor
+* [Editor](https://github.com/pixel-corp/tedit-support/wiki/Editor)
 * Find Missing
 * Table
 * Test
