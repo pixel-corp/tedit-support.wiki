@@ -16,5 +16,7 @@ As they are individual files, there is 1 schema file for each namespace.
 
 ![image](https://user-images.githubusercontent.com/2091902/208407927-4e545529-b565-4681-acc5-c47effadacc1.png)
 
+Icon | Description
+--- | ---
 ![image](https://user-images.githubusercontent.com/2091902/208407985-13aa0c6f-92a3-405a-a2a9-19defad321c0.png) | Generate JSON schemas again
 ![image](https://user-images.githubusercontent.com/2091902/208408070-af6f1df2-a4e1-4ad2-973f-bb4f5c19629d.png) | Switch between namespaces
