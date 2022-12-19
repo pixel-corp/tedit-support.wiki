@@ -1,4 +1,4 @@
-[tedit](./tedit-documentation)
+[Home](./Home)
 * [Manage Project](./Manage-Project)
 * [Editor](./Editor)
 * [Find Missing](./Find-Missing)
