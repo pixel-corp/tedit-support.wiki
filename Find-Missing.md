@@ -30,3 +30,5 @@ The first editor input is the default language of your app (can be changed in th
 The second editor input is the missing language(s) for the given property key.
 You can change it at anytime: 
 ![image](https://user-images.githubusercontent.com/2091902/208403093-1486bea1-a5cc-4bc0-8263-e4f3d914445d.png)
+
+Controls for both input are the same than in the [Editor Form view](https://github.com/pixel-corp/tedit-support/wiki/Editor#form-view)
