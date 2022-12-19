@@ -4,7 +4,7 @@
 
 * [Create / Open / Save](https://github.com/pixel-corp/tedit-support/wiki/Create---Open---Save)
 * [Editor](https://github.com/pixel-corp/tedit-support/wiki/Editor)
-* Find Missing
+* [Find Missing](https://github.com/pixel-corp/tedit-support/wiki/Find-Missing)
 * Table
 * Test
 * JSON Schemas
