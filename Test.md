@@ -20,7 +20,7 @@ The expression will be evaluated against an i18next instance initialized with yo
 
 ### Useful links
 
-* _[VS Code - Basic Editing](https://code.visualstudio.com/docs/editor/codebasics)_
+* [VS Code - Basic Editing](https://code.visualstudio.com/docs/editor/codebasics)
 * [i18next - Translation Function](https://www.i18next.com/translation-function/)
 
 ## Results
