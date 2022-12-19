@@ -1,5 +1,3 @@
-# tedit documentation
-
 ![hero-screenshot-small](https://user-images.githubusercontent.com/2091902/208388666-513d8450-2d7b-4720-91a5-e1b8e008f626.png)
 
 ## Features
