@@ -1,5 +1,3 @@
-# Create / Open / Save
-
 Since the app is based on i18next, tedit projects have following file structure:
 
 ```text
