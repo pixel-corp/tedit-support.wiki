@@ -2,7 +2,7 @@
 
 ## Features
 
-* [Manage Project](https://github.com/pixel-corp/tedit-support/wiki/Create---Open---Save)
+* [Manage Project](./Manage-Project)
 * [Editor](https://github.com/pixel-corp/tedit-support/wiki/Editor)
 * [Find Missing](https://github.com/pixel-corp/tedit-support/wiki/Find-Missing)
 * [Table](https://github.com/pixel-corp/tedit-support/wiki/Table)
