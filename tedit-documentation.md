@@ -3,12 +3,12 @@
 ## Features
 
 * [Manage Project](./Manage-Project)
-* [Editor](https://github.com/pixel-corp/tedit-support/wiki/Editor)
-* [Find Missing](https://github.com/pixel-corp/tedit-support/wiki/Find-Missing)
-* [Table](https://github.com/pixel-corp/tedit-support/wiki/Table)
-* Test
-* JSON Schemas
-* Settings
+* [Editor](./Editor)
+* [Find Missing](./Find-Missing)
+* [Table](./Table)
+* [Test](./Test)
+* [JSON Schemas](./JSON-Schemas)
+* [Settings](./Settings)
 
 ---
 
