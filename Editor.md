@@ -1,5 +1,3 @@
-# Translation Editor
-
 ![hero-screenshot-small](https://user-images.githubusercontent.com/2091902/208392770-bbae7dad-6f4c-4a1a-bdbe-6b559d1b878e.png)
 
 Primary entry point of the application, the translation editor gives control over the structure of your translation files.
